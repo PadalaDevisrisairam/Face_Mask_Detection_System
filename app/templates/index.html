@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Face Mask Detection</title>
+    <style>
+        body { text-align: center; font-family: Arial; }
+        #video { border: 3px solid #333; border-radius: 10px; }
+        button { margin-top: 20px; padding: 10px 20px; font-size: 16px; }
+    </style>
+</head>
+<body>
+    <h2>Face Mask Detection</h2>
+    <button onclick="startDetection()">Detect Face</button>
+    <div>
+        <img id="video" src="" width="640" height="480">
+    </div>
+
+    <script>
+        function startDetection() {
+            document.getElementById('video').src = '/video_feed';
+        }
+    </script>
+</body>
+</html>
